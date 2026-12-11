@@ -1,0 +1,3 @@
+# Only count C# toward the repo's language stats
+* linguist-detectable=false
+*.cs linguist-detectable=true
